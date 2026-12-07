@@ -1103,3 +1103,20 @@ html[dir="rtl"] .sp-loop__cycle {
     scale: -1 1;
   }
 }
+
+/* Badge for a changelog line that shipped from a visitor suggestion. */
+.from-suggestion {
+  display: inline-block;
+  margin-inline-start: 0.55em;
+  padding: 0.12em 0.45em 0.08em;
+  border: 1px solid var(--line, #2c303a);
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: var(--accent, #c8b48a);
+  vertical-align: 0.15em;
+  white-space: nowrap;
+}
