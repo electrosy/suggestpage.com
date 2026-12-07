@@ -10,20 +10,20 @@
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-i18n="hiw.title">How it works — Suggest Page</title>
-<meta name="description" data-i18n="hiw.desc" content="Visitors suggest improvements, ideas appear on the public board, the owner approves with one tap, and the page grows.">
+<title data-i18n="hiw.title">How the page builds itself: four steps — Suggest Page</title>
+<meta name="description" data-i18n="hiw.desc" content="How Suggest Page works in four steps: a visitor suggests, the board shows it, the owner approves with one tap, and the page updates on the next republish.">
 <link rel="canonical" href="https://suggestpage.com/how-it-works/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Color It Company">
-<meta property="og:title" content="How it works — Suggest Page">
-<meta property="og:description" content="Visitors suggest improvements, ideas appear on the public board, the owner approves with one tap, and the page grows.">
+<meta property="og:title" content="How the page builds itself — four steps">
+<meta property="og:description" content="A visitor suggests, the board shows it, the owner approves with one tap, and the page updates. The page does not change on its own.">
 <meta property="og:url" content="https://suggestpage.com/how-it-works/">
 <meta property="og:image" content="https://suggestpage.com/images/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="How it works — Suggest Page">
-<meta name="twitter:description" content="Visitors suggest improvements, ideas appear on the public board, the owner approves with one tap, and the page grows.">
+<meta name="twitter:title" content="How the page builds itself — four steps">
+<meta name="twitter:description" content="A visitor suggests, the board shows it, the owner approves with one tap, and the page updates. The page does not change on its own.">
 <meta name="twitter:image" content="https://suggestpage.com/images/og.png">
 <script src="/js/sp-theme-boot.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -74,7 +74,67 @@ body{background:var(--base-2,#14161c);color:var(--ink,#e8e6e1)}
 .site-legal-foot{margin-top:48px;padding:18px 0 28px;border-top:1px solid var(--line,#2c303a);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 16px;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;text-align:center}
 .site-legal-foot a{color:var(--ink-soft,#9b9a96);text-decoration:none}
 .site-legal-foot a:hover{color:var(--accent,#c8b48a)}
+.faq{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.faq li{padding:0;border-inline-start:2px solid var(--line,#2c303a);padding-inline-start:14px}
+.faq strong{display:block;font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink,#e8e6e1);margin-bottom:4px;font-weight:500}
+.faq span{font-family:"IBM Plex Mono",monospace;font-size:13px;line-height:1.7;color:var(--ink-soft,#9b9a96)}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does the page really build itself?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It grows from visitor suggestions, with a person in the middle. A visitor suggests an improvement, it appears on the public board, and the owner approves with one tap. After a Yes, the page grows on the next republish. The page does not change on its own."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who approves a suggestion?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The owner marks each idea Yes, Later, or No with one tap. That mark is a person. Yes can ship, Later stays on the board under consideration, and No declines it. The live page does not change on Later or No, and it does not change with no approval."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When does the page update after an approval?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On the next republish. The board is a static data.json file, and the board and page update from it when the site republishes. After a Yes, the board shows the new status, and a small edit can land."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do visitors need an account to suggest something?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A visitor opens the suggestion page and sends an improvement: a fix, a feature, or a change. Name and email are optional, and no account is needed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many updates are included?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Page Pack includes up to 12 Yes / Later / No status updates a year. Site Care adds monthly triage plus small edits from ideas marked Yes, such as an FAQ line, a roadmap note, or a features-style change."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I see the loop on this site?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Send a suggestion on /suggest/, read the public board on /suggestions/, and see what's been built on the changelog at /changelog/."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="e-wrap">
@@ -210,6 +270,18 @@ body{background:var(--base-2,#14161c);color:var(--ink,#e8e6e1)}
       <a href="/suggestions/" data-i18n="hiw.try.board">Read the public board</a>
     </p>
     <p data-i18n-html="hiw.changelog">See what's been built: <a href="/changelog/">Changelog</a>.</p>
+  </section>
+
+  <section class="sec" id="faq" aria-labelledby="hiw-faq-h">
+    <h2 id="hiw-faq-h" data-i18n="hiw.faq.h2">Questions about the loop</h2>
+    <ul class="faq">
+      <li><strong data-i18n="hiw.faq.q1">Does the page really build itself?</strong> <span data-i18n="hiw.faq.a1">It grows from visitor suggestions, with a person in the middle. A visitor suggests an improvement, it appears on the public board, and the owner approves with one tap. After a Yes, the page grows on the next republish. The page does not change on its own.</span></li>
+      <li><strong data-i18n="hiw.faq.q2">Who approves a suggestion?</strong> <span data-i18n="hiw.faq.a2">The owner marks each idea Yes, Later, or No with one tap. That mark is a person. Yes can ship, Later stays on the board under consideration, and No declines it. The live page does not change on Later or No, and it does not change with no approval.</span></li>
+      <li><strong data-i18n="hiw.faq.q3">When does the page update after an approval?</strong> <span data-i18n="hiw.faq.a3">On the next republish. The board is a static data.json file, and the board and page update from it when the site republishes. After a Yes, the board shows the new status, and a small edit can land.</span></li>
+      <li><strong data-i18n="hiw.faq.q4">Do visitors need an account to suggest something?</strong> <span data-i18n="hiw.faq.a4">No. A visitor opens the suggestion page and sends an improvement: a fix, a feature, or a change. Name and email are optional, and no account is needed.</span></li>
+      <li><strong data-i18n="hiw.faq.q5">How many updates are included?</strong> <span data-i18n="hiw.faq.a5">Page Pack includes up to 12 Yes / Later / No status updates a year. Site Care adds monthly triage plus small edits from ideas marked Yes, such as an FAQ line, a roadmap note, or a features-style change.</span></li>
+      <li><strong data-i18n="hiw.faq.q6">Can I see the loop on this site?</strong> <span data-i18n-html="hiw.faq.a6">Yes. Send a suggestion on <a style="color:var(--accent,#c8b48a)" href="/suggest/">/suggest/</a>, read the public board on <a style="color:var(--accent,#c8b48a)" href="/suggestions/">/suggestions/</a>, and see what's been built on the changelog at <a style="color:var(--accent,#c8b48a)" href="/changelog/">/changelog/</a>.</span></li>
+    </ul>
   </section>
 
   <section class="sec examples" aria-labelledby="examples">
