@@ -1120,3 +1120,122 @@ html[dir="rtl"] .sp-loop__cycle {
   vertical-align: 0.15em;
   white-space: nowrap;
 }
+
+/* Compact plan picker. Same card metrics as the sell-page pricing grid,
+   scoped so other .btn / .card rules on a page are left alone.
+   Logical properties only, so Hebrew (dir=rtl) keeps the same stacking. */
+.plan-cta {
+  padding: 36px 0;
+}
+.plan-cta h2 {
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-weight: 400;
+  font-size: clamp(28px, 5vw, 40px);
+  letter-spacing: .02em;
+  line-height: 1;
+  margin: 0 0 12px;
+  color: var(--ink, #e8e6e1);
+}
+.plan-cta__lede {
+  max-width: 62ch;
+  margin: 0 0 18px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--ink-soft, #9b9a96);
+}
+.plan-cta .grid {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+}
+@media (min-width: 700px) {
+  .plan-cta .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.plan-cta .card {
+  border: 1px solid var(--line, #2c303a);
+  padding: 22px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  background: color-mix(in srgb, var(--ink, #e8e6e1) 3%, transparent);
+}
+.plan-cta .card h3 {
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-weight: 400;
+  font-size: 28px;
+  letter-spacing: .02em;
+  line-height: 1;
+  margin: 0;
+  color: var(--ink, #e8e6e1);
+}
+.plan-cta .card p {
+  margin: 0;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--ink-soft, #9b9a96);
+}
+.plan-cta .card .price {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 13px;
+  letter-spacing: .06em;
+  line-height: 1.4;
+  color: var(--accent, #c8b48a);
+  margin: 0;
+}
+.plan-cta a.btn {
+  display: block;
+  align-self: stretch;
+  margin-top: auto;
+  text-align: center;
+  text-decoration: none;
+  background: var(--ink, #e8e6e1);
+  color: var(--base-2, #14161c);
+  border: 1px solid var(--ink, #e8e6e1);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  padding: 12px 18px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.plan-cta a.btn:hover,
+.plan-cta a.btn:focus-visible {
+  background: var(--accent, #c8b48a);
+  border-color: var(--accent, #c8b48a);
+  color: var(--base-2, #14161c);
+}
+.plan-cta a.btn:focus-visible {
+  outline: 2px solid var(--accent, #c8b48a);
+  outline-offset: 2px;
+}
+.plan-cta .checkout-legal {
+  margin: 14px 0 0;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--muted, #63666e);
+}
+.plan-cta .checkout-legal a,
+.plan-cta__more a {
+  color: var(--accent, #c8b48a);
+  text-underline-offset: 3px;
+}
+.plan-cta__more {
+  margin: 14px 0 0;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12px;
+  letter-spacing: .08em;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+.plan-cta__more a:focus-visible,
+.plan-cta .checkout-legal a:focus-visible {
+  outline: 2px solid var(--accent, #c8b48a);
+  outline-offset: 3px;
+}
