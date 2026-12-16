@@ -992,6 +992,26 @@ footer { margin-top: 2rem; }
   border: 1px solid var(--line, #2c303a);
   background: color-mix(in srgb, var(--ink, #e8e6e1) 4%, transparent);
 }
+a.sp-loop__card:link,
+a.sp-loop__card:visited {
+  color: inherit;
+  text-decoration: none;
+}
+a.sp-loop__card:hover,
+a.sp-loop__card:focus-visible {
+  color: inherit;
+  text-decoration: none;
+  border-color: var(--accent, #c8b48a);
+  background: color-mix(in srgb, var(--accent, #c8b48a) 12%, transparent);
+}
+a.sp-loop__card:hover .sp-loop__label,
+a.sp-loop__card:focus-visible .sp-loop__label {
+  color: var(--accent, #c8b48a);
+}
+a.sp-loop__card:focus-visible {
+  outline: 2px solid var(--accent, #c8b48a);
+  outline-offset: 3px;
+}
 .sp-loop__n {
   font-family: "IBM Plex Mono", monospace;
   font-size: 10px;
