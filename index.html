@@ -43,6 +43,7 @@ body{background:var(--base-2,#14161c);color:var(--ink,#e8e6e1)}
 .e-hero .lede{max-width:62ch;margin:18px 0 0;font-family:"IBM Plex Mono",monospace;font-size:13.5px;line-height:1.7;color:var(--ink-soft,#9b9a96)}
 .e-hero .demo{max-width:62ch;margin:14px 0 0;font-family:"IBM Plex Mono",monospace;font-size:12.5px;line-height:1.65;color:var(--ink,#e8e6e1)}
 .e-hero .demo a{color:var(--accent,#c8b48a);text-underline-offset:3px}
+.e-hero .running{max-width:none;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line,#2c303a)}
 .themes{display:flex;gap:0;border:1px solid var(--line,#2c303a)}
 .themes button{appearance:none;background:transparent;border:0;border-right:1px solid var(--line,#2c303a);color:var(--muted,#63666e);font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.1em;padding:5px 10px;cursor:pointer;text-transform:uppercase}
 .themes button:last-child{border-right:0}
@@ -301,6 +302,13 @@ body{background:var(--base-2,#14161c);color:var(--ink,#e8e6e1)}
     <h1 data-i18n="home.h1">The page that builds itself</h1>
     <p class="lede" data-i18n="home.lede">Visitors suggest improvements. Ideas appear on the public board. The owner approves with one tap, and the page grows.</p>
     <p class="demo" data-i18n-html="home.demo">Live demos: <a href="/suggest/">suggestpage.com</a> · <a href="https://stevenphilley.com/suggest/">stevenphilley.com</a> · <a href="https://panatau.com/suggest.html">panatau.com</a></p>
+    <p class="demo running">
+      <span data-i18n="home.running">Running on real sites</span>
+      <a href="https://stevenphilley.com" data-i18n="ex.sp.name">stevenphilley.com</a>
+      <a href="https://panatau.com" data-i18n="ex.pan.name">panatau.com</a>
+      <a href="https://digiflux.one" data-i18n="ex.df.name">digiflux.one</a>
+      <a href="/examples/" data-i18n="home.running.more">See the live examples</a>
+    </p>
   </header>
 
   <section class="sp-loop" aria-labelledby="sp-loop-heading">
