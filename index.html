@@ -73,6 +73,15 @@ body{background:var(--base-2,#14161c);color:var(--ink,#e8e6e1)}
 .btn:hover{background:var(--accent,#c8b48a);border-color:var(--accent,#c8b48a);color:var(--base-2,#14161c)}
 .optional{margin-top:18px;padding:16px 18px;border:1px dashed var(--line,#2c303a);font-family:"IBM Plex Mono",monospace;font-size:13px;line-height:1.7;color:var(--ink-soft,#9b9a96)}
 .optional strong{color:var(--ink,#e8e6e1);font-weight:500}
+.plan-cmp{margin-top:22px}
+.plan-cmp h3{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:clamp(22px,3.2vw,30px);letter-spacing:.02em;margin:0 0 10px;color:var(--ink,#e8e6e1)}
+.plan-cmp__scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.plan-cmp__table{width:100%;min-width:36rem;border-collapse:collapse;font-family:"IBM Plex Mono",monospace;font-size:12.5px}
+.plan-cmp__table th,.plan-cmp__table td{border:1px solid var(--line,#2c303a);padding:10px 12px;text-align:start;vertical-align:top;color:var(--ink-soft,#9b9a96)}
+.plan-cmp__table thead th{color:var(--accent,#c8b48a);font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:11px;background:color-mix(in srgb,var(--ink,#e8e6e1) 6%,transparent)}
+.plan-cmp__table tbody th{color:var(--ink,#e8e6e1);font-weight:500}
+.plan-cmp__table th:first-child,.plan-cmp__table td:first-child{min-width:12rem}
+.plan-cmp__table th:nth-child(n+2),.plan-cmp__table td:nth-child(n+2){min-width:10.5rem}
 .status-table{width:100%;border-collapse:collapse;margin-top:8px;font-family:"IBM Plex Mono",monospace;font-size:12.5px}
 .status-table th,.status-table td{border:1px solid var(--line,#2c303a);padding:10px 12px;text-align:left;vertical-align:top;color:var(--ink-soft,#9b9a96)}
 .status-table th{color:var(--accent,#c8b48a);font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:11px}
@@ -449,6 +458,47 @@ body{background:var(--base-2,#14161c);color:var(--ink,#e8e6e1)}
         <a class="btn" href="https://buy.stripe.com/fZu3cu6ol5c72TydTl1Fe00" data-i18n="home.care.buy">Buy Site Care — $39/mo</a>
         <p class="checkout-legal" data-i18n-html="home.checkout_legal">By buying you agree to the <a href="/terms/">Terms</a>, <a href="/privacy/">Privacy Policy</a>, and <a href="/refunds/">Refunds</a>.</p>
       </article>
+    </div>
+    <div class="plan-cmp">
+      <h3 id="plan-compare" data-i18n="home.cmp.h">Compare Page Pack and Site Care</h3>
+      <div class="plan-cmp__scroll">
+        <table class="plan-cmp__table" aria-labelledby="plan-compare">
+          <thead>
+            <tr>
+              <th scope="col" data-i18n="home.cmp.col.feature">Feature</th>
+              <th scope="col" data-i18n="home.cmp.col.pack">Page Pack ($39/yr)</th>
+              <th scope="col" data-i18n="home.cmp.col.care">Site Care ($39/mo)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row" data-i18n="home.cmp.r1">Static page, suggestion form &amp; public board</th>
+              <td data-i18n="home.cmp.included">Included</td>
+              <td data-i18n="home.cmp.included">Included</td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="home.cmp.r2">Owner approval before changes</th>
+              <td data-i18n="home.cmp.signed">Signed Yes / Later / No links</td>
+              <td data-i18n="home.cmp.signed">Signed Yes / Later / No links</td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="home.cmp.r3">Status updates &amp; board republish</th>
+              <td data-i18n="home.cmp.pack.updates">Up to 12 / year</td>
+              <td data-i18n="home.cmp.care.updates">Monthly triage + passes as needed</td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="home.cmp.r4">Small page edits from approved ideas</th>
+              <td data-i18n="home.cmp.pack.edits">You edit your own files</td>
+              <td data-i18n="home.cmp.care.edits">Included (FAQ, roadmap, features-style)</td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="home.cmp.r5">You keep the files (GitHub Pages–friendly)</th>
+              <td data-i18n="home.cmp.yes">Yes</td>
+              <td data-i18n="home.cmp.yes">Yes</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </div>
     <div class="optional" data-i18n-html="home.board_build">
       <strong>Board Build — $299 one-time (optional).</strong>
