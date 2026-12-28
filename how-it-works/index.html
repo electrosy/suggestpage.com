@@ -61,6 +61,20 @@ body{background:var(--base-2,#14161c);color:var(--ink,#e8e6e1)}
 .hiw-steps li::before{content:counter(hiw);position:absolute;inset-inline-start:0;inset-block-start:0;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;color:var(--accent,#c8b48a);border:1px solid var(--line,#2c303a);width:1.8rem;height:1.8rem;display:flex;align-items:center;justify-content:center}
 .hiw-steps h3{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:26px;letter-spacing:.02em;margin:0 0 6px;color:var(--ink,#e8e6e1)}
 .hiw-steps p{margin:0}
+.hiw-journey{padding-top:28px}
+.hiw-journey h2{margin-bottom:10px}
+.hiw-journey__lede{margin:0 0 16px;max-width:62ch}
+.hiw-journey__list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.hiw-journey__list a{display:flex;flex-direction:column;align-items:stretch;gap:6px;height:100%;min-width:0;box-sizing:border-box;padding:12px 12px 14px;border:1px solid var(--line,#2c303a);background:rgba(0,0,0,.14);text-decoration:none;color:inherit;text-align:start}
+.hiw-journey__list a:hover,.hiw-journey__list a:focus-visible{border-color:var(--accent,#c8b48a);background:color-mix(in srgb,var(--accent,#c8b48a) 12%,transparent)}
+.hiw-journey__list a:focus-visible{outline:2px solid var(--accent,#c8b48a);outline-offset:2px}
+.hiw-journey__n{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.14em;color:var(--accent,#c8b48a)}
+.hiw-journey__t{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:22px;letter-spacing:.02em;line-height:1;color:var(--ink,#e8e6e1)}
+.hiw-journey__p{font-family:"IBM Plex Mono",monospace;font-size:12px;line-height:1.55;color:var(--ink-soft,#9b9a96);overflow-wrap:anywhere}
+.hiw-journey__go{margin-block-start:auto;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.06em;color:var(--accent,#c8b48a);overflow-wrap:anywhere}
+@media (max-width:760px){
+  .hiw-journey__list{grid-template-columns:1fr}
+}
 .cmp-table{width:100%;border-collapse:collapse;margin:8px 0 18px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;table-layout:fixed}
 .cmp-table th,.cmp-table td{border:1px solid var(--line,#2c303a);padding:10px 12px;text-align:start;vertical-align:top;color:var(--ink-soft,#9b9a96);overflow-wrap:anywhere}
 .cmp-table thead th{color:var(--accent,#c8b48a);font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:11px}
@@ -202,6 +216,53 @@ body{background:var(--base-2,#14161c);color:var(--ink,#e8e6e1)}
       <span class="sp-loop__return-line" aria-hidden="true"></span>
     </p>
     <p class="sp-loop__note" data-i18n="loop.note">The owner approves with one tap. The page does not change until then.</p>
+  </section>
+
+  <section class="sec hiw-journey" aria-labelledby="journey">
+    <h2 id="journey" data-i18n="hiw.journey.h2">One suggestion's journey</h2>
+    <p class="hiw-journey__lede" data-i18n="hiw.journey.lede">Follow a single idea from the form to this changelog. Your page builds itself from visitors' suggestions the owner approves. The page does not change without that approval.</p>
+    <ol class="hiw-journey__list">
+      <li>
+        <a href="/suggest/" data-i18n-title="hiw.journey.s1.link" title="Open the live suggest form">
+          <span class="hiw-journey__n" aria-hidden="true">01</span>
+          <span class="hiw-journey__t" data-i18n="hiw.journey.s1.t">Posted</span>
+          <span class="hiw-journey__p" data-i18n="hiw.journey.s1.p">A visitor posts the idea at /suggest/. Name and email are optional. No account.</span>
+          <span class="hiw-journey__go" data-i18n="hiw.journey.s1.go">/suggest/</span>
+        </a>
+      </li>
+      <li>
+        <a href="/suggestions/" data-i18n-title="hiw.journey.s2.link" title="Open the public board">
+          <span class="hiw-journey__n" aria-hidden="true">02</span>
+          <span class="hiw-journey__t" data-i18n="hiw.journey.s2.t">On the board</span>
+          <span class="hiw-journey__p" data-i18n="hiw.journey.s2.p">The idea appears on the public board at /suggestions/, pending until the owner decides.</span>
+          <span class="hiw-journey__go" data-i18n="hiw.journey.s2.go">/suggestions/</span>
+        </a>
+      </li>
+      <li>
+        <a href="#approve" data-i18n-title="hiw.journey.s3.link" title="Open the owner approval step">
+          <span class="hiw-journey__n" aria-hidden="true">03</span>
+          <span class="hiw-journey__t" data-i18n="hiw.journey.s3.t">Owner decides</span>
+          <span class="hiw-journey__p" data-i18n="hiw.journey.s3.p">The owner taps a signed Yes / No / Later decision link. Yes can ship. Later parks it. No declines it. The page does not change on Later, No, or with no approval.</span>
+          <span class="hiw-journey__go" data-i18n="hiw.journey.s3.go">Signed link</span>
+        </a>
+      </li>
+      <li>
+        <a href="/" data-i18n-title="hiw.journey.s4.link" title="Open the live page">
+          <span class="hiw-journey__n" aria-hidden="true">04</span>
+          <span class="hiw-journey__t" data-i18n="hiw.journey.s4.t">Built</span>
+          <span class="hiw-journey__p" data-i18n="hiw.journey.s4.p">After a Yes, the approved idea is built into the page on the next republish.</span>
+          <span class="hiw-journey__go" data-i18n="hiw.journey.s4.go">/</span>
+        </a>
+      </li>
+      <li>
+        <a href="/changelog/" data-i18n-title="hiw.journey.s5.link" title="Open the changelog">
+          <span class="hiw-journey__n" aria-hidden="true">05</span>
+          <span class="hiw-journey__t" data-i18n="hiw.journey.s5.t">Changelog</span>
+          <span class="hiw-journey__p" data-i18n="hiw.journey.s5.p">A dated line lands on /changelog/ for the shipped change.</span>
+          <span class="hiw-journey__go" data-i18n="hiw.journey.s5.go">/changelog/</span>
+        </a>
+      </li>
+    </ol>
   </section>
 
   <section class="sec" aria-labelledby="steps">
