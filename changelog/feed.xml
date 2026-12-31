@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Suggest Page — Built by suggestions</title>
+  <link href="https://suggestpage.com/changelog/" rel="alternate" type="text/html"/>
+  <link href="https://suggestpage.com/changelog/feed.xml" rel="self" type="application/atom+xml"/>
+  <id>tag:suggestpage.com,2026:changelog</id>
+  <updated>2026-12-30T17:00:00-08:00</updated>
+  <author>
+    <name>Color It Company</name>
+  </author>
+  <entry>
+    <title>Added an Atom feed so you can follow each change as it ships.</title>
+    <link href="https://suggestpage.com/changelog/" rel="alternate" type="text/html"/>
+    <id>tag:suggestpage.com,2026:changelog-2026-12-30</id>
+    <updated>2026-12-30T17:00:00-08:00</updated>
+    <published>2026-12-30T17:00:00-08:00</published>
+    <content type="text">Added an Atom feed so you can follow each change as it ships.</content>
+  </entry>
+  <entry>
+    <title>Added dedicated OpenGraph share card images for the website suggestion box and feature request board guides.</title>
+    <link href="https://suggestpage.com/changelog/" rel="alternate" type="text/html"/>
+    <id>tag:suggestpage.com,2026:changelog-2026-12-29</id>
+    <updated>2026-12-29T17:00:00-08:00</updated>
+    <published>2026-12-29T17:00:00-08:00</published>
+    <content type="text">Added dedicated OpenGraph share card images for the website suggestion box and feature request board guides.</content>
+  </entry>
+  <entry>
+    <title>Added suggestpage.com itself to Live examples (/examples/) alongside stevenphilley.com, panatau.com, and digiflux.one, with links to the suggest form, board, and changelog.</title>
+    <link href="https://suggestpage.com/changelog/" rel="alternate" type="text/html"/>
+    <id>tag:suggestpage.com,2026:changelog-2026-12-24</id>
+    <updated>2026-12-24T17:00:00-08:00</updated>
+    <published>2026-12-24T17:00:00-08:00</published>
+    <content type="text">Added suggestpage.com itself to Live examples (/examples/) alongside stevenphilley.com, panatau.com, and digiflux.one, with links to the suggest form, board, and changelog.</content>
+  </entry>
+  <entry>
+    <title>Added dedicated OpenGraph share card images for How it works, Live examples and the changelog.</title>
+    <link href="https://suggestpage.com/changelog/" rel="alternate" type="text/html"/>
+    <id>tag:suggestpage.com,2026:changelog-2026-12-21</id>
+    <updated>2026-12-21T17:00:00-08:00</updated>
+    <published>2026-12-21T17:00:00-08:00</published>
+    <content type="text">Added dedicated OpenGraph share card images for How it works, Live examples and the changelog.</content>
+  </entry>
+  <entry>
+    <title>Show the live sites running Suggest Page on the home page.</title>
+    <link href="https://suggestpage.com/changelog/" rel="alternate" type="text/html"/>
+    <id>tag:suggestpage.com,2026:changelog-2026-12-17</id>
+    <updated>2026-12-17T17:00:00-08:00</updated>
+    <published>2026-12-17T17:00:00-08:00</published>
+    <content type="text">Show the live sites running Suggest Page on the home page.</content>
+  </entry>
+  <entry>
+    <title>The four loop steps on the homepage and How it works now link to the live suggest form, board, approval step and changelog.</title>
+    <link href="https://suggestpage.com/changelog/" rel="alternate" type="text/html"/>
+    <id>tag:suggestpage.com,2026:changelog-2026-12-16</id>
+    <updated>2026-12-16T17:00:00-08:00</updated>
+    <published>2026-12-16T17:00:00-08:00</published>
+    <content type="text">The four loop steps on the homepage and How it works now link to the live suggest form, board, approval step and changelog.</content>
+  </entry>
+  <entry>
+    <title>Added a feature request board guide at /feature-request-board/.</title>
+    <link href="https://suggestpage.com/changelog/" rel="alternate" type="text/html"/>
+    <id>tag:suggestpage.com,2026:changelog-2026-12-15</id>
+    <updated>2026-12-15T17:00:00-08:00</updated>
+    <published>2026-12-15T17:00:00-08:00</published>
+    <content type="text">Added a feature request board guide at /feature-request-board/.</content>
+  </entry>
+  <entry>
+    <title>Guide pages now show their own title and summary when you share them.</title>
+    <link href="https://suggestpage.com/changelog/" rel="alternate" type="text/html"/>
+    <id>tag:suggestpage.com,2026:changelog-2026-12-14</id>
+    <updated>2026-12-14T17:00:00-08:00</updated>
+    <published>2026-12-14T17:00:00-08:00</published>
+    <content type="text">Guide pages now show their own title and summary when you share them.</content>
+  </entry>
+  <entry>
+    <title>Clearer Page Pack and Site Care buttons on How it works, the suggestion box guide and the changelog.</title>
+    <link href="https://suggestpage.com/changelog/" rel="alternate" type="text/html"/>
+    <id>tag:suggestpage.com,2026:changelog-2026-12-11</id>
+    <updated>2026-12-11T17:00:00-08:00</updated>
+    <published>2026-12-11T17:00:00-08:00</published>
+    <content type="text">Clearer Page Pack and Site Care buttons on How it works, the suggestion box guide and the changelog.</content>
+  </entry>
+  <entry>
+    <title>How it works now compares a suggestion box with a plain contact form.</title>
+    <link href="https://suggestpage.com/changelog/" rel="alternate" type="text/html"/>
+    <id>tag:suggestpage.com,2026:changelog-2026-12-10</id>
+    <updated>2026-12-10T17:00:00-08:00</updated>
+    <published>2026-12-10T17:00:00-08:00</published>
+    <content type="text">How it works now compares a suggestion box with a plain contact form.</content>
+  </entry>
+  <entry>
+    <title>Added a Live examples page showing Suggest Page on real sites.</title>
+    <link href="https://suggestpage.com/changelog/" rel="alternate" type="text/html"/>
+    <id>tag:suggestpage.com,2026:changelog-2026-12-09</id>
+    <updated>2026-12-09T17:00:00-08:00</updated>
+    <published>2026-12-09T17:00:00-08:00</published>
+    <content type="text">Added a Live examples page showing Suggest Page on real sites.</content>
+  </entry>
+  <entry>
+    <title>New page: a website suggestion box that builds your page, for people searching for one.</title>
+    <link href="https://suggestpage.com/changelog/" rel="alternate" type="text/html"/>
+    <id>tag:suggestpage.com,2026:changelog-2026-12-08</id>
+    <updated>2026-12-08T17:00:00-08:00</updated>
+    <published>2026-12-08T17:00:00-08:00</published>
+    <content type="text">New page: a website suggestion box that builds your page, for people searching for one.</content>
+  </entry>
+  <entry>
+    <title>Started this public changelog so the site shows its own progress.</title>
+    <link href="https://suggestpage.com/changelog/" rel="alternate" type="text/html"/>
+    <id>tag:suggestpage.com,2026:changelog-2026-12-07</id>
+    <updated>2026-12-07T17:00:00-08:00</updated>
+    <published>2026-12-07T17:00:00-08:00</published>
+    <content type="text">Started this public changelog so the site shows its own progress.</content>
+  </entry>
+  <entry>
+    <title>The homepage and /sell/ now lead with “The page that builds itself,” and a new How it works page walks through the loop.</title>
+    <link href="https://suggestpage.com/changelog/" rel="alternate" type="text/html"/>
+    <id>tag:suggestpage.com,2026:changelog-2026-12-05</id>
+    <updated>2026-12-05T17:00:00-08:00</updated>
+    <published>2026-12-05T17:00:00-08:00</published>
+    <content type="text">The homepage and /sell/ now lead with “The page that builds itself,” and a new How it works page walks through the loop.</content>
+  </entry>
+</feed>
