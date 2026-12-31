@@ -33,6 +33,14 @@
     <content type="text">Added dedicated OpenGraph share card images for the website suggestion box and feature request board guides.</content>
   </entry>
   <entry>
+    <title>Added suggestpage.com itself to Live examples (/examples/) alongside stevenphilley.com, panatau.com, and digiflux.one, with links to the suggest form, board, and changelog.</title>
+    <link href="https://suggestpage.com/changelog/" rel="alternate" type="text/html"/>
+    <id>tag:suggestpage.com,2026:changelog-2026-12-24</id>
+    <updated>2026-12-24T17:00:00-08:00</updated>
+    <published>2026-12-24T17:00:00-08:00</published>
+    <content type="text">Added suggestpage.com itself to Live examples (/examples/) alongside stevenphilley.com, panatau.com, and digiflux.one, with links to the suggest form, board, and changelog.</content>
+  </entry>
+  <entry>
     <title>Added dedicated OpenGraph share card images for How it works, Live examples and the changelog.</title>
     <link href="https://suggestpage.com/changelog/" rel="alternate" type="text/html"/>
     <id>tag:suggestpage.com,2026:changelog-2026-12-21</id>
