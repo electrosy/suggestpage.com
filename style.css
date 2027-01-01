@@ -1259,3 +1259,78 @@ html[dir="rtl"] .sp-loop__cycle {
   outline: 2px solid var(--accent, #c8b48a);
   outline-offset: 3px;
 }
+
+/* Latest builds from the public changelog (home, sell). */
+.latest-builds {
+  padding: 26px 0 28px;
+  border-bottom: 1px solid var(--line, #2c303a);
+}
+.latest-builds__title {
+  margin: 0 0 14px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--accent, #c8b48a);
+}
+.latest-builds__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+}
+.latest-builds__list[hidden],
+.latest-builds__fallback[hidden] {
+  display: none !important;
+}
+.latest-builds__list li {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr;
+  gap: 8px 18px;
+  align-items: baseline;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line, #2c303a);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--ink-soft, #9b9a96);
+}
+.latest-builds__list li:last-child {
+  border-bottom: 0;
+}
+.latest-builds__list time {
+  font-size: 12px;
+  letter-spacing: .04em;
+  color: var(--accent, #c8b48a);
+  font-variant-numeric: tabular-nums;
+}
+.latest-builds__fallback,
+.latest-builds__more {
+  margin: 10px 0 0;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ink-soft, #9b9a96);
+}
+.latest-builds__more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+}
+.latest-builds__fallback a,
+.latest-builds__more a {
+  color: var(--accent, #c8b48a);
+  text-underline-offset: 3px;
+}
+.latest-builds__fallback a:focus-visible,
+.latest-builds__more a:focus-visible {
+  outline: 2px solid var(--accent, #c8b48a);
+  outline-offset: 3px;
+}
+@media (max-width: 560px) {
+  .latest-builds__list li {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
