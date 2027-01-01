@@ -384,6 +384,16 @@ body{background:var(--base-2,#14161c);color:var(--ink,#e8e6e1)}
     <p class="sp-loop__more"><a href="/how-it-works/" data-i18n="loop.more">How this loop works</a></p>
   </section>
 
+  <section class="latest-builds" aria-labelledby="latest-builds-heading" data-latest-builds>
+    <h2 id="latest-builds-heading" class="latest-builds__title" data-i18n="home.latest.h2">Latest builds</h2>
+    <ol class="latest-builds__list" data-latest-builds-list hidden></ol>
+    <p class="latest-builds__fallback" data-latest-builds-fallback data-i18n-html="home.latest.fallback">See the newest shipped changes on the <a href="/changelog/">changelog</a>.</p>
+    <p class="latest-builds__more">
+      <a href="/changelog/" data-i18n="home.latest.more">See the full changelog</a>
+      <a href="/changelog/feed.xml" data-i18n="cl.feed">Follow updates (Atom feed)</a>
+    </p>
+  </section>
+
         <section class="sec" aria-labelledby="demo-video">
     <h2 id="demo-video" data-i18n="home.video.h2">See it in action</h2>
     <p data-i18n="home.video.lede">Landscape walkthroughs — homepage, board, and shipping Yes ideas.</p>
@@ -553,6 +563,7 @@ body{background:var(--base-2,#14161c);color:var(--ink,#e8e6e1)}
     <a href="mailto:steven@coloritcompany.com" data-i18n="legal.contact">Contact</a>
   </footer>
 <script src="/js/i18n.js" defer></script>
+<script src="/js/latest-builds.js" defer></script>
 <script src="/js/yt-playlist.js" defer></script>
 <script src="/js/checkout-track.js" defer></script>
 </body>
